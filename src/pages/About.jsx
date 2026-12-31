@@ -1,4 +1,4 @@
-import { cloudinaryImage } from '@/utils/cloudinary';
+import { cloudinaryImage, cloudinaryVideo } from '@/utils/cloudinary';
 import Gallery from '../components/Home/Gallery';
 import Team from '../components/Home/Team';
 import HeroVideo from '../components/hero-video';
@@ -114,7 +114,7 @@ function About() {
 
       {/* Hero Video Section - Below Feature Cards */}
       <HeroVideo
-        videoSrc="https://res.cloudinary.com/djqx5qrb1/video/upload/v1794386038/video/recap-2025.mp4"
+        videoSrc={cloudinaryVideo("/video/recap-2025.mp4")}
         showHeader={false}
       />
 

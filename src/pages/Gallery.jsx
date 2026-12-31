@@ -6,8 +6,8 @@ import Hero from '@/components/Hero';
 
 // Guest Lecturers Images
 const guestImages = [
-  { src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794383516/guest/striver.jpg", alt: "Striver" },
-  { src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794383522/guest/sunchit_dudeja.jpg", alt: "Sunchit Dudeja" },
+  { src: cloudinaryImage("/guest/striver.jpeg"), alt: "Striver" },
+  { src: cloudinaryImage("/guest/sunchit_dudeja.jpeg"), alt: "Sunchit Dudeja" },
   { src: cloudinaryImage("/guest/kamran_ali.jpeg"), alt: "Kamran Ali" },
   { src: cloudinaryImage("/guest/love_babbar.jpg"), alt: "Love Babbar" },
   { src: cloudinaryImage("/guest/lakshya_kumar.jpeg"), alt: "Lakshya Kumar" },
@@ -175,7 +175,7 @@ function Gallery() {
           </div>
 
           {/* Gallery Grid */}
-          {activeTabData && <GallerySection images={activeTabData.images} />}
+          {activeTabData && <GallerySection key={activeTab} images={activeTabData.images} />}
         </div>
       </div>
     </>
