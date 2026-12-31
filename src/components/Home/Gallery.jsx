@@ -1,37 +1,38 @@
 import { PixelImage } from "../pixel-image";
 import { useEffect, useRef, useState } from "react";
+import { cloudinaryImage } from '@/utils/cloudinary';
 
 const galleryImages = [
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_1.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_1.jpg"),
     alt: "SCEECS 2024 Gallery Image 1"
   },
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_2.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_2.jpg"),
     alt: "SCEECS 2024 Gallery Image 2"
   },
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_3.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_3.jpg"),
     alt: "SCEECS 2024 Gallery Image 3"
   },
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_4.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_4.jpg"),
     alt: "SCEECS 2024 Gallery Image 4"
   },
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_5.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_5.jpg"),
     alt: "SCEECS 2024 Gallery Image 5"
   },
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_6.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_6.jpg"),
     alt: "SCEECS 2024 Gallery Image 6"
   },
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_7.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_7.jpg"),
     alt: "SCEECS 2024 Gallery Image 7"
   },
   {
-    src: "https://res.cloudinary.com/djqx5qrb1/image/upload/v1794386258/hero_images/SCEECS24_8.jpg",
+    src: cloudinaryImage("/hero_images/SCEECS24_8.jpg"),
     alt: "SCEECS 2024 Gallery Image 8"
   }
 ];
